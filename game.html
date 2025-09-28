@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PvZ TC: Maker!</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #222;
+    }
+    #game {
+      display: block;
+      margin: 0 auto;
+      background: black;
+    }
+    #seedbank {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 100px;
+      background: rgba(20,20,20,0.8);
+      overflow-x: scroll;
+      white-space: nowrap;
+    }
+    .packet {
+      display: inline-block;
+      width: 80px;
+      height: 80px;
+      margin: 10px;
+      border: 2px solid white;
+      background: #444;
+      color: white;
+      text-align: center;
+      font-size: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="seedbank"></div>
+  <canvas id="game"></canvas>
+  <script src="gamelogic.js"></script>
+</body>
+</html>

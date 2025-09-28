@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PvZ TC: Maker! - Loading</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #000;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+    #warning {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 20px;
+    }
+    img {
+      display: block;
+      margin: 10px auto;
+      width: 256px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div id="warning">
+    <p><b>WARNING:</b> Fanmade sandbox project. Not affiliated with PopCap/EA.</p>
+    <img src="logo.png" alt="PvZ TC: Maker! Logo">
+    <p id="fact"></p>
+  </div>
+  <audio id="loadingSound" src="loading.wav" autoplay></audio>
+  <script>
+    const facts = [
+      "Fun Fact: Trump-erine throws tariffs that deal splash damage.",
+      "Fun Fact: Escargantuar blocks lanes with snail goo!",
+      "Fun Fact: Gun-apple overheats if it fires too much.",
+      "Fun Fact: Bounce-berry pushes zombies back on bite.",
+      "Fun Fact: Pacseed chomps zombies whole but takes time to digest."
+    ];
+    document.getElementById("fact").textContent = facts[Math.floor(Math.random()*facts.length)];
+    setTimeout(()=>{ window.location.href="game.html"; }, 4000);
+  </script>
+</body>
+</html>
